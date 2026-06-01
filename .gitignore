@@ -1,0 +1,64 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+
+# Eclipse
+.metadata/
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+*~.nib
+local.properties
+.settings/
+.loadpath
+.recommenders/
+.project
+.classpath
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+hs_err_pid*
+replay_pid*
+
+# Logs
+logs/
+*.log
+
+# Test Reports
+test-output/
+surefire-reports/
+failsafe-reports/
+
+# Selenium Screenshots and Reports
+screenshots/
+reports/
+allure-results/
+allure-report/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# IntelliJ IDEA (if used occasionally)
+.idea/
+*.iml
+
+# VS Code (if used occasionally)
+.vscode/
+
+# Environment files
+.env
+.env.*
+
+# Generated files
+generated/
